@@ -54,7 +54,7 @@ services:
          ME_CONFIG_BASICAUTH_USERNAME: admin
          ME_CONFIG_BASICAUTH_PASSWORD: admin123456
       volumes:
-         - mongodb-data
+         - mongodb-data:data/db
       networks:
          - library-mern-api
 
